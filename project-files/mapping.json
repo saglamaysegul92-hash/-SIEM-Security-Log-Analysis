@@ -1,0 +1,62 @@
+{
+ "settings": {
+  "number_of_replicas": 0
+ },
+ "mappings": {
+  "properties": {
+   "@timestamp": {
+    "type": "date"
+   },
+   "message": {
+    "type": "text"
+   },
+   "event": {
+    "properties": {
+     "category": {
+      "type": "keyword"
+     },
+     "action": {
+      "type": "keyword"
+     },
+     "outcome": {
+      "type": "keyword"
+     }
+    }
+   },
+   "source": {
+    "properties": {
+     "ip": {
+      "type": "ip"
+     }
+    }
+   },
+   "destination": {
+    "properties": {
+     "ip": {
+      "type": "ip"
+     },
+     "port": {
+      "type": "integer"
+     }
+    }
+   },
+   "user": {
+    "properties": {
+     "name": {
+      "type": "keyword"
+     }
+    }
+   },
+   "labels": {
+    "properties": {
+     "synthetic": {
+      "type": "keyword"
+     },
+     "scenario": {
+      "type": "keyword"
+     }
+    }
+   }
+  }
+ }
+}
